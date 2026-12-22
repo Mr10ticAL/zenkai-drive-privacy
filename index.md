@@ -5,7 +5,7 @@ title: Privacy Policy - Zenkai Drive
 
 # Privacy Policy — Zenkai Drive
 
-**Last updated: 23 September 2026**
+**Last updated: 22 December 2026**
 
 Zenkai Drive is a workout tracker. This policy describes what the app does with
 your information. It is short because the app does very little with it.
@@ -117,4 +117,4 @@ If this policy changes, the "Last updated" date above will change with it.
 
 ## Contact
 
-Questions about this policy: **arkanuminfinite@gmail.com**
+Questions about this policy: **krakhaus@duck.com**
